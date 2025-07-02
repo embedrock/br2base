@@ -51,11 +51,15 @@ sudo mkdir /mnt/boot
 sudo mkdir /mnt/rootfs
 sudo mount /dev/sde1 /mnt/boot
 sudo mount /dev/sde2 /mnt/rootfs
-sudo cp -f br_external/output/images/MLO br_external/output/images/u-boot.img br_external/output/images/zImage br_external/output/images/am335x-boneblack.dtb extlinux/extlinux.conf /mnt/boot
+sudo rm -rf /mnt/rootfs/*
+sudo rm -rf /mnt/boot/*
 
-sudo tar -C /mnt/rootfs/ -xf br_external/output/images/rootfs.tar
-mkdir /mnt/boot/extlinux
-sudo cp -f ../extlinux.conf /mnt/boot/extlinux
+sudo cp -f br_external/output/bbb/images/MLO br_external/output/bbb/images/u-boot.img br_external/output/bbb/images/zImage br_external/output/bbb/images/am335x-boneblack.dtb /mnt/boot
+
+sudo tar -C /mnt/rootfs/ -xf br_external/output/bbb/images/rootfs.tar
+
+sudo mkdir /mnt/boot/extlinux
+sudo cp -f extlinux.conf /mnt/boot/extlinux
 
 sudo umount /mnt/boot
 sudo umount /mnt/rootfs
