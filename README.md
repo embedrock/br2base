@@ -20,6 +20,8 @@ m list-defconfigs
 # настроить конфигурацию сборки
 m menuconfig
 
+m savedefconfig
+
 # пересобрать всё
 m clean all
 ```
