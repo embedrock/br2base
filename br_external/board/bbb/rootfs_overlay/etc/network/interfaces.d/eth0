@@ -1,4 +1,2 @@
 auto eth0
-iface eth0 inet inet dhcp
-    udhcpc_opts -T 1 -t 3 -b
-iface default inet dhcp
+iface eth0 inet dhcp

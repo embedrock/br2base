@@ -1,0 +1,8 @@
+config BR2_PACKAGE_NINVADERS
+    bool "ninvaders"
+    depends on BR2_PACKAGE_NCURSES
+    help
+    	Simple game just for example
+
+comment "ninvaders needs a packaga ncurses"
+	depends on !BR2_PACKAGE_NCURSES
