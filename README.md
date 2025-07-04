@@ -51,8 +51,8 @@ sudo mkfs.ext4 -L rootfs -E nodiscard /dev/sde2
 
 sudo mkdir /mnt/boot
 sudo mkdir /mnt/rootfs
-sudo mount /dev/sde1 /mnt/boot
-sudo mount /dev/sde2 /mnt/rootfs
+sudo mount /dev/sdf1 /mnt/boot
+sudo mount /dev/sdf2 /mnt/rootfs
 sudo rm -rf /mnt/rootfs/*
 sudo rm -rf /mnt/boot/*
 
