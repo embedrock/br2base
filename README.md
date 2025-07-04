@@ -1,6 +1,8 @@
 # br2base
 Base project for br2external
-
+```
+sudo dd if=br_external/output/bbb/images/sdcard.img of=/dev/sdf bs=1M conv=fsync
+```
 from root directory:
 ```
 source br_external/env_setup.sh
