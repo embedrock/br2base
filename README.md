@@ -17,6 +17,7 @@ make clean all 2>&1 | tee build.log
 ```
 other useful commands:
 ```
+m linux-dirclean
 m all
 m help
 m list-defconfigs
