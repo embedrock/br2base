@@ -26,9 +26,9 @@ genimage \
 	--outputpath "${BINARIES_DIR}" \
 	--config "${GENIMAGE_CFG}"
 
-rm -rf mkdir -f "${BOARD_DIR}/../../output/bbb/nfsroot"
-mkdir "${BOARD_DIR}/../../output/bbb/nfsroot"
-cd "${BOARD_DIR}/../../output/bbb/nfsroot"
-tar xvf ../images/rootfs.tar
+rm -rf "$HOME/Projects/nfsroot"
+mkdir "$HOME/Projects/nfsroot"
+cd "$HOME/Projects/nfsroot"
+tar xvf ${BOARD_DIR}/../../output/bbb/images/rootfs.tar
 
 exit $?
